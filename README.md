@@ -33,6 +33,6 @@ Bienvenido a mi espacio de ingeniería y diseño digital. Me especializo en la i
 class VictorRamirezSepulveda:
     def __init__(self):
         self.nombre = 'Victor Ramirez Sepulveda'
-        self.marca = 'DigitalJustone'
+        self.marca = 'VRSDigital'
         self.habilidades_clave = ['Antigravity', 'Full-Stack IA', 'Product Design']
         self.mision = 'Transformar ideas complejas en productos digitales estéticos y funcionales'
